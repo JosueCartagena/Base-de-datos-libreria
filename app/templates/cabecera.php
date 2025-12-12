@@ -19,13 +19,14 @@
         <nav class="navbar navbar-expand navbar-light bg-light">
                 <div class="nav navbar-nav">
                     <a class="nav-item nav-link active" href="#" aria-current="page">
-                    <a class="nav-item nav-link" href="#">Inicio</a>
+                    <a class="nav-item nav-link" href="index.php">Inicio</a>
                     <a class="nav-item nav-link" href="vista_libros_disponible.php">Libros</a>
-                    <a class="nav-item nav-link" href="prestar_libros.php">Prestar</a>
+                    <a class="nav-item nav-link" href="vista_libros_admin.php">Prestar</a>
                     <a class="nav-item nav-link" href="#">Cerrar seccion</a>
                 </div>
             </nav>
 <div class="container">
     <div class="row">
         <div class="col-12">
+            <div class="row">
             

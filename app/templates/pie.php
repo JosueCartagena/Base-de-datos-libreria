@@ -1,5 +1,3 @@
-<br>
-pie.php(pie de la aplicacion)
 
         <script
             src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
@@ -17,4 +15,4 @@ pie.php(pie de la aplicacion)
 
           </div>
     </div>
-</div>
+</div>  
